@@ -1,8 +1,10 @@
 # Table of contents
-[## Home](https://github.com/Hamster339/Piping_Tune_List/wiki)
+[Home](https://github.com/Hamster339/Piping_Tune_List/wiki)
 
 
 ## Design Docs
+* [Project Dictionary](https://github.com/Hamster339/Piping_Tune_List/wiki/Project-Dictionary)
+* [User Stories Document](https://github.com/Hamster339/Piping_Tune_List/wiki/User-Stories-Document)
 
 ## Inical Planning documents
 * [Inical Brain Storm](https://github.com/Hamster339/Piping_Tune_List/wiki/Inical-Brain-Storm)
