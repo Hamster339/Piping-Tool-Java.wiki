@@ -1,6 +1,8 @@
 # Table of contents
 [Home](https://github.com/Hamster339/Piping_Tune_List/wiki)
 
+## Newsletters
+* [Newsletter #1](https://github.com/Hamster339/Piping_Tune_List/wiki/Newsletter-%231)
 
 ## Design Docs
 * [Project Dictionary](https://github.com/Hamster339/Piping_Tune_List/wiki/Project-Dictionary)
@@ -12,3 +14,4 @@
 * [Survey Plan](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Plan)
 * [Survey Results](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Results)
 * [Surney analyis](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Analisis)
+
