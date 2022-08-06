@@ -1,16 +1,16 @@
 ### Minimum viable product
-User can open program to use it
+* User can open program to use it
 
-User can add a new list to the program so they can start adding tunes
-User can add a new tune to a list so they can save a tune to the program
+* User can add a new list to the program so they can start adding tunes
+* User can add a new tune to a list so they can save a tune to the program
 
-User can name the new tune to distingish it from others
-User can specify the style of tune (march stathspay ect) so they know what style it is
-User can specify time signiture of the tune so they know what it is
-User can view all the infomation about each tune
+* User can name the new tune to distingish it from others
+* User can specify the style of tune (march stathspay ect) so they know what style it is
+* User can specify time signiture of the tune so they know what it is
+* User can view all the infomation about each tune
 
-User can drag tunes between different lists to change which list they are in
-User can change the position of lists on the screen to oranize the lists
+* User can drag tunes between different lists to change which list they are in
+* User can change the position of lists on the screen to oranize the lists
 
 ### Should have
 * User can create a set of tunes to link multiple tunes togeather
