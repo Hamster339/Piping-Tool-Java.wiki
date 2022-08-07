@@ -6,6 +6,7 @@ As stated in the [Platform Decision Document](https://github.com/Hamster339/Pipi
 Advantages:
 * Team has the most experience with this language.
 * Simple, easy-to-use language.
+
 Disadvantages:
 * Not inherently Object-oriented, which the proposed system of tunes and lists would be benefited from.
 
@@ -20,6 +21,7 @@ Advantages:
 * Cross-platform on pc, mac and Linux
 * The Phoenix version is new and built for simplicity.
 * Full Framework, with a variety of features
+
 Disadvantages:
 * Less used than others and so has less documentation
 * Dev team has no experience
@@ -36,6 +38,7 @@ Advantages:
 * Cross-platform with both pc, mac and Linux, as well as Ios and android.
 * Offical python port of Qt, which is a very wide use framework
 * Qt-based means cross-platform development is easy
+
 Disadvantages:
 * team has no experience
 * A lot of unnecessary features 
@@ -48,6 +51,7 @@ Advantages:
 * team has experience
 * Not the whole framework so simpler
 * Most commonly used framework
+
 Disadvantages:
 * Not whole framework so fewer features
 * can look outdated on windows
