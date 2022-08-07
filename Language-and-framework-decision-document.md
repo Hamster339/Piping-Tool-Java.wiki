@@ -2,6 +2,8 @@
 This document lays out the decision for which langue and framework to use when developing this project.
 As stated in the [Platform Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Platform-Decision-Document), The software will be developed for PC. based on the dev team's experience, three options exist for the choice of programming language. Python, java and c++.
 
+As the decision between languages and frameworks are intertwined, and one cannot be decided without the other, both issues are decided together in this document.
+
 # Python
 Advantages:
 * Team has the most experience with this language.
