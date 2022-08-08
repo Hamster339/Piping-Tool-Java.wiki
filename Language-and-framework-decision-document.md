@@ -4,6 +4,8 @@ As stated in the [Platform Decision Document](https://github.com/Hamster339/Pipi
 
 As the decision between languages and frameworks are intertwined, and one cannot be decided without the other, both issues are decided together in this document.
 
+Python, java and c++ have been selected as possible languages based on which languages the dev team is expirienced in.
+
 # Python
 Advantages:
 * Team has the most experience with this language.
@@ -64,24 +66,72 @@ The initial choice comes down to between PySide and wxpython on one side, which 
 
 From some quick googling, I find PySide to be slightly better looking than wxPython. This is combined with the fact that PySide has better cross-platform capabilities. The ios and android support mean that the team does not have to learn a new framework if the project were to be transferred to an app as described in the [survey analysis document](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Analisis).
 
-Overall, if python was to be chosen a the programming language, Pyside Gui would be the best GUI framework to use.
+Overall, if python was to be chosen as the programming language, Pyside Gui would be the best GUI framework to use.
 
 # Java
 Advantages:
-* 
+* OO which would work well with the proposed design
+* Great cross platform capibility 
 Disadvantages:
-* 
+* team has less experience than python
+* more complex language
+
 ## Java Frameworks
-### 
-### 
-### 
+Two possible options for a GUI framework for java are JavaFX, Swing and Apache Pivot
+
+### JavaFX
+Advantages:
+* newer version of swing with improvements
+* Fully cross-platform
+* Touch screen support
+* more modern and consistent look.
+
+Disadvantages:
+* new so less documentation
+
+### Swing
+Advantages:
+* Lighter weight, which might suit the simplicity of the purposed design
+
+Disadvantages:
+* No touch screen support
+* Older look
+
+### Conclution
+For java the choice is clear. JavaFX is developed by oracle itself and is a new version of the previous most-used framework swift. The only differences seem to be improvements. For java, unlike python where the de-facto framework Tkinter is slightly outdated, there appears to be no reason not to choose the java de facto GUI framework JavaFX for this project, if java is to be chosen as the language.
 
 # C++
 Advantages:
-* 
+* C-based languages have high control over low-level functions.
+* Efficient
+
 Disadvantages:
-* 
+* Mainly used for system programming
+* platform dependent
+* team has little experience
+* Higher complexity
+ 
 ## c++ Frameworks
-### 
-### 
-### 
+### wxWidgets
+Advantages:
+* Open source with no licence requirements
+
+Disadvantages:
+* Widgets don't look native on any system.
+ 
+### QT
+
+Advantages:
+* More advanced features.
+
+Disadvantages:
+* Requires licence if used for proprietary software.
+ 
+## conclution
+In terms of a framework for C++, Qt seems to be a better choice. Licensing isn't an issue as this project is decidedly open source and Qt seems to have a better look.
+
+#Final Decision
+
+To begin, C++ can be discounted. The increased efficiency and control it brings are not needed in this project. c++ is generally more used for systems programming than application development. Java and python far outclass c++ in terms of suitability for this project.
+
+Given the choice between Java and Python, Java edges ahead. Its OO nature makes it more suitable than python for this project, and its platform independents will hemp when adding Linx and mac support to the project later. Additionally, the officially supported JavaFX seems a great GUI framework.
