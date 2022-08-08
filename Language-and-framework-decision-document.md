@@ -130,7 +130,7 @@ Disadvantages:
 ## conclution
 In terms of a framework for C++, Qt seems to be a better choice. Licensing isn't an issue as this project is decidedly open source and Qt seems to have a better look.
 
-#Final Decision
+# Final Decision
 
 To begin, C++ can be discounted. The increased efficiency and control it brings are not needed in this project. c++ is generally more used for systems programming than application development. Java and python far outclass c++ in terms of suitability for this project.
 
