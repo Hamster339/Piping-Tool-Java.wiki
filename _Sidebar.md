@@ -6,9 +6,10 @@
 
 ## Design Docs
 * [Project Dictionary](https://github.com/Hamster339/Piping_Tune_List/wiki/Project-Dictionary)
+* [Object Design Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Object-Design-Doc)
 * [User Stories Document](https://github.com/Hamster339/Piping_Tune_List/wiki/User-Stories-Document)
 * [Platform Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Platform-Decision-Document)
-* [Language and Framework Decition Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Language-and-framework-decision-document)
+* [Language and Framework Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Language-and-framework-decision-document)
 
 ## Inicial Planning documents
 * [Inical Brain Storm](https://github.com/Hamster339/Piping_Tune_List/wiki/Inical-Brain-Storm)
