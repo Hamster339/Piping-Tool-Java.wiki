@@ -8,12 +8,14 @@
 * [Project Dictionary](https://github.com/Hamster339/Piping_Tune_List/wiki/Project-Dictionary)
 * [Object Design Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Object-Design-Doc)
 * [User Stories Document](https://github.com/Hamster339/Piping_Tune_List/wiki/User-Stories-Document)
+
 * [Platform Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Platform-Decision-Document)
 * [Language and Framework Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Language-and-framework-decision-document)
+* [String representation Issue](https://github.com/Hamster339/Piping_Tune_List/wiki/String-representration-of-objects)
 
-## Inicial Planning documents
+## Initial Planning documents
 * [Inical Brain Storm](https://github.com/Hamster339/Piping_Tune_List/wiki/Inical-Brain-Storm)
 * [Survey Plan](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Plan)
 * [Survey Results](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Results)
-* [Surney analyis](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Analisis)
+* [Survey analyis](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Analisis)
 
