@@ -13,9 +13,10 @@
 * [Platform Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Platform-Decision-Document)
 * [Language and Framework Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Language-and-framework-decision-document)
 * [String representation Issue](https://github.com/Hamster339/Piping_Tune_List/wiki/String-representration-of-objects)
+* [Testing Stratagy](https://github.com/Hamster339/Piping_Tune_List/wiki/Testing-Stratagy)
 
 ## Initial Planning documents
-* [Inical Brain Storm](https://github.com/Hamster339/Piping_Tune_List/wiki/Inical-Brain-Storm)
+* [Initial Brain Storm](https://github.com/Hamster339/Piping_Tune_List/wiki/Inical-Brain-Storm)
 * [Survey Plan](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Plan)
 * [Survey Results](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Results)
 * [Survey analyis](https://github.com/Hamster339/Piping_Tune_List/wiki/Survey-Analisis)
