@@ -5,4 +5,8 @@ List: A list of tunes or sets
 
 Set: A list that can only contain tunes
 
-Custom metadata: In addition to each tune haveing a style, time signiture ect. the user can speifcy as many other fields as they like
+Custom metadata: In addition to each tune having a style, time signature etc. the user can specify as many other fields as they like
+
+Sprint: In this project, a sprint is one software iteration cycle.
+
+Feature: in this project, a feature is everything implemented in one sprint.
