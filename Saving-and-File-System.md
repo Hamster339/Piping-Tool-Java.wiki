@@ -4,14 +4,13 @@ As shown in the user stories document, for the program to meet the minimum viabl
 It has been decided that the best way to do this is to save the lists and tunes to a file, and to read that file back in on the next run of the program.
 This document will lay out how this has been implemented.
 
-# Main method
-While the program is running, the user's repertory will be stored in an attribute of the main method, called repertoire. This is shown in the object design document.
+# Repertoire method 
+While the program is running, the user's repertory will be stored as on object called Repertoire. This object contains attributes for the master list, and the other lists in the repository.
 
-On program start, the repertoire will be read in from files using a helper function load.
+The master list is a list of all the tunes in the repertoire. A tune cannot be in another list and not the master list, and all tunes in other lists point to the objects stored in the master list. This reduces the number of duplicate objects.
 
-When changes have been made, it will be saved again using a helper function save
+This object is responsible for saving and loading the repertoire from the disk
 
-Both these methods will be part of the main method.
 
 # File Organization
 The user's piping repertoire will be stored in files with the custom extension .prl
