@@ -45,7 +45,8 @@ If a master list has been found, the rest of the list files will be loaded in an
 # Save()
 ## What it does
 All the lists stored in the repertoire attribute will be written to files.
-Any other files in directory will be removed
+Any other files in directory will be removed.
+Repertoire directory assumed to exist beforehand. It is responsibility of Load() method to ensure it exits, as you load first on program start before saving
 
 Ability to save individual files when they are changed to be added later
 
