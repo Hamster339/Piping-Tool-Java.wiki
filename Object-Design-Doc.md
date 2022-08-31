@@ -1,5 +1,5 @@
 
-[Object.Design.Doc.3(1).odt](https://github.com/Hamster339/Piping_Tune_List/files/9462585/Object.Design.Doc.3.1.odt)
+[ObjectDesignDoc.odt](https://github.com/Hamster339/Piping_Tune_List/files/9462625/ObjectDesignDoc.odt)
 
 
 ### justifications and notes:
