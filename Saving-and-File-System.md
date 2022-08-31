@@ -36,8 +36,8 @@ The file directory will first be searched for the master list, and a blank one c
 If a master list has been found, the rest of the list files will be loaded in and the list items created and saved to the program as above.
 
 ## Error prevention
-* If the master list is not found, any other files in the directory will be removed
-* If any file has a defect that doesn't fit the format, that file will be removed. If that file is the master list, the above procedure applies.
+* if master list is not found, a new one will be created
+* If any file has a defect that doesn't fit the format, that file will be removed.
 * If a list contains a tune that is not in the master list, it will be removed
 * Reporting of errors to be dealt with when UI is made in a later iteration
 
