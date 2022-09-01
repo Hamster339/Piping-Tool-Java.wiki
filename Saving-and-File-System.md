@@ -31,9 +31,12 @@ A list file will have the following structure:<br/>
 
 # Load()
 ## What it does
-The file directory will first be searched for the master list, and a blank one created if not found. The tune objects for all the tunes will be created and added to the repertoire attribute.
+All tune and list objects stored in the files are read and created in the program
 
-If a master list has been found, the rest of the list files will be loaded in and the list items created and saved to the program as above.
+If the directory does not exist, or the master file does not exist, the program will skip loading.
+if a malformed file that causes an error is read, that file will be removed.
+
+Load assumes Files alrady exist to load, if they dont loading is skipped. It is the responsibility of save to ensure directory and master file exist.
 
 ## Error prevention
 * If any file has a defect that doesn't fit the format, that file will be removed.
@@ -45,13 +48,9 @@ If a master list has been found, the rest of the list files will be loaded in an
 ## What it does
 All the lists stored in the repertoire attribute will be written to files.
 
-Repertoire directory assumed to exist beforehand. It is responsibility of Load() method to ensure it exits, as you load first on program start before saving
-
-Ability to save individual files when they are changed to be added later
-
 
 ## Error prevention
-* If file cannot be saved, user is notified
+* If the file cannot be saved, the user is notified
 * If Directory does not exist, it will be created
 * If Master file does not exist, it will be created
 * All files in directory are removed and re-written (may change later)
