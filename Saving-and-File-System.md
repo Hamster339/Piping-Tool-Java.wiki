@@ -5,9 +5,9 @@ It has been decided that the best way to do this is to save the lists and tunes 
 This document will lay out how this has been implemented.
 
 # Repertoire method 
-While the program is running, the user's repertory will be stored as on object called Repertoire. This object contains attributes for the master list, and the other lists in the repository.
+While the program is running, the user's repertory will be stored as an object called Repertoire. This object contains attributes for the master list, and the other lists in the repository.
 
-The master list is a list of all the tunes in the repertoire. A tune cannot be in another list and not the master list, and all tunes in other lists point to the objects stored in the master list. This reduces the number of duplicate objects.
+The master list is a list of all the tunes in the repertoire. A tune cannot be in another list and not the master list, and all tunes in other lists point to the objects stored in the master list. This reduces the number of duplicate objects. this si enforced in the load method and through the UI
 
 This object is responsible for saving and loading the repertoire from the disk
 
