@@ -10,3 +10,5 @@ Custom metadata: In addition to each tune having a style, time signature etc. th
 Sprint: In this project, a sprint is one software iteration cycle.
 
 Feature: in this project, a feature is everything implemented in one sprint.
+
+New item menu: the menu that allows a user to create a new list or tune from scratch
