@@ -9,6 +9,7 @@
 * [Object Design Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Object-Design-Doc)
 * [User Stories Document](https://github.com/Hamster339/Piping_Tune_List/wiki/User-Stories-Document)
 * [Saving and File System](https://github.com/Hamster339/Piping_Tune_List/wiki/Saving-and-File-System)
+* [Minimum viable product Wireframes and explination](https://github.com/Hamster339/Piping_Tune_List/wiki/Minimum-viable-product-Wireframes-and-explination)
 
 ## Decision Justifications
 * [Platform Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Platform-Decision-Document)
