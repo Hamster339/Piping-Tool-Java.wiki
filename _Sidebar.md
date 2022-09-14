@@ -3,6 +3,7 @@
 
 ## Newsletters
 * [Newsletter #1](https://github.com/Hamster339/Piping_Tune_List/wiki/Newsletter-%231)
+* [Newsletter #2](https://github.com/Hamster339/Piping_Tune_List/wiki/Newsletter-%232)
 
 ## Design Docs
 * [Project Dictionary](https://github.com/Hamster339/Piping_Tune_List/wiki/Project-Dictionary)
