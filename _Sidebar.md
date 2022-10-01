@@ -11,6 +11,7 @@
 * [User Stories Document](https://github.com/Hamster339/Piping_Tune_List/wiki/User-Stories-Document)
 * [Saving and File System](https://github.com/Hamster339/Piping_Tune_List/wiki/Saving-and-File-System)
 * [Minimum viable product Wireframes and explination](https://github.com/Hamster339/Piping_Tune_List/wiki/Minimum-viable-product-Wireframes-and-explination)
+* [JavaFX lists design doc](https://github.com/Hamster339/Piping_Tune_List/wiki/Java-fx-lists-design-doc)
 
 ## Decision Justifications
 * [Platform Decision Document](https://github.com/Hamster339/Piping_Tune_List/wiki/Platform-Decision-Document)
