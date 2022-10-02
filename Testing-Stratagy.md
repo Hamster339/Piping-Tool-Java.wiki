@@ -22,7 +22,10 @@ This methodology re requires less effort that TTD but results in less stringent 
 Not using tests means that the project can not benefit from the great benefits of testing, but also requires no extra effort.
 
 # Conclusion
-Due to the current very small scale of the project, and the developers lack of skills in testing, TTD is a bit overkill and would slow down the project considerably, with much more time spent writing tests than writing code.
+Due to the current very small scale of the project, and the developer's lack of skills in testing, TTD is a bit overkill and would slow down the project considerably, with much more time spent writing tests than writing code.
 
-With the scale of the project, not using unit tests is feasible, but in order to increase the dev team experience of testing, and to make the program more scalable, testing after each feature would be the best option. For the purposes of this project, a "feature" for testing will be defined as one sprint/iteration.
+With the scale of the project, not using unit tests is feasible, but in order to increase the dev team's experience of testing, and to make the program more scalable, testing after each feature would be the best option. For the purposes of this project, a "feature" for testing will be defined as one sprint/iteration.
+
+# supplement: GUI
+Gui testing is more complex. The team has decided to follow the methodology of moving the logic of GUI code to separate functions that can be tested, and replying on manual testing to make sure GUI works
 
