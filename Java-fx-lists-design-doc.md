@@ -29,6 +29,4 @@ The style of the whole screen is defined in an external CSS file called appStyle
 as each node is created the style sheet is applied to it with an id, that is used in the CSS file to change the properties.
 
 ## FXML
-It is possible to define the layout of the lists in an FXML file. It was decided not to use this, as in this program the number of lists and the number of tunes in each list is dynamic and it was difficult to represent this in the FXML file.
-
-Instead the nodes will be specified and added in the java code.
+It is possible to define the layout of the lists in an FXML file. While originally it was decided not to do this, it has since been decided to use this for all page elements that are unchanging, such as the new list button or the contents of the new list and new tune forms. The lists themselves will be dynamically added via java code.
